@@ -1,0 +1,28 @@
+# =============================================
+# requirements.txt
+# Danh sách thư viện Python đã sử dụng trong dự án
+# Cài đặt bằng lệnh: pip install -r requirements.txt
+# =============================================
+
+# Web Framework
+fastapi
+
+# ASGI Server (chạy ứng dụng FastAPI)
+uvicorn[standard]
+
+# ORM & Database
+sqlalchemy
+pymysql
+sqlalchemy-utils
+
+# Bảo mật - Mã hóa mật khẩu
+bcrypt
+
+# Bảo mật - JWT Token
+PyJWT
+
+# Validation dữ liệu (đi kèm FastAPI)
+pydantic
+
+# Đọc biến môi trường từ file .env
+python-dotenv
